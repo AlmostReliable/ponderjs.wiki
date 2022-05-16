@@ -10,7 +10,7 @@ const IDLE_TICK_LENGTH = TICK_LENGTH * 3;
 
 onEvent("ponder.registry", (event) => {
     /**
-     * Prints all particle names in the client.txt which can be used for `scene.particles.simple()`.
+     * Prints all particle names in the client.txt which can be used for scene.particles.simple().
      */
     event.printParticleNames();
 
@@ -28,19 +28,19 @@ onEvent("ponder.registry", (event) => {
             /**
              * Using `scene.particles.` returns an object to set additional options
              *
-             * .density(number) -> Sets the density of the particles.
-             * .gravity(number) -> Sets the gravity of the particles.
-             * .physics(true or false) -> Sets if the particles have physics.
-             * .collision(true or false) -> Sets if the particles stop by collision.
-             * .roll(number) -> Do a barrell roll!
-             * .scale(number) -> Scale the particles between 0.01 and 4.
-             * .lifetime(number) -> Set the lifetime of the particles.
+             * .density(number) -> sets the density of the particles
+             * .gravity(number) -> sets the gravity of the particles
+             * .physics(true or false) -> whether the particles have physics
+             * .collision(true or false) -> whether the particles stop by collision
+             * .roll(number) -> does a barrell roll
+             * .scale(number) -> scales the particles between 0.01 and 4
+             * .lifetime(number) -> sets the lifetime of the particles
              *
-             * .motion(vec3) -> Sets the motion of the particles.
-             * .speed(vec3) -> Sets the speed of the particles. Affects the motion if given.
-             * .area(vec3) -> Sets the area of the particles.
-             * .delta(vec3) -> Sets the delta of the particles. Same as the particle command.
-             * .withinBlockSpace() -> Sets the particles to be within the block space.
+             * .motion(vec3) -> sets the motion of the particles
+             * .speed(vec3) -> sets the speed of the particles, affects the motion
+             * .area(vec3) -> sets the area of the particles
+             * .delta(vec3) -> sets the delta of the particles,same as the particle command
+             * .withinBlockSpace() -> sets the particles to be within the block space
              *
              * .transform((tick, position, motion) => { ... })  -> return [newPosition, newVector]
              * .transformPosition((tick, position) => { ... })  -> return newPosition
@@ -97,7 +97,7 @@ onEvent("ponder.registry", (event) => {
             });
 
             /**
-             * You also can directly transform all in once.
+             * Can also directly transform all in one.
              * Must return [ position_vector, motion_vector ] or [ [x, y, z], [mx, my, mz] ]
              */
             scene.particles.simple(TICK_LENGTH * 3, "small_flame", [4, 1.5, 0]).transform((tick, p, m) => {
@@ -166,7 +166,7 @@ onEvent("ponder.registry", (event) => {
 
             scene.addKeyframe();
             /**
-             * The 1 is the first radius, the 0.5 the second radius.
+             * The 1 is the first radius, the 0.5 is the second radius.
              * The last argument is the axis "X", "Y" or "Z".
              */
             scene.particles

@@ -1,8 +1,10 @@
 # `"ponder.registry"` Event
-- For `event.create()` you only need to pass in the items the scene should be registered for.
-- For `.scene()` you don't need to pass a default structure anymore, if you don't have one. Check [getting started](./1.-Getting-Started) for more information.
 
-# For the scene builder
+- `event.create()` only needs the items the scene should be registered for now
+- `.scene()` no longer requires a default structure anymore, if you don't have one
+- check [getting started](./1.-Getting-Started) for more information
+
+# Scene Builder
 
 | Old version       | New version                             |
 | ----------------- | --------------------------------------- |
@@ -14,7 +16,8 @@
 | `scene.special()` | `scene.special` or `scene.getSpecial()` |
 
 ## Shortcuts
-### Showing a text
+
+### Showing a Text
 Old:
 ```js
 scene
@@ -28,7 +31,8 @@ New:
 ```js
 scene.text(50, "This is an example text to show", util.vector().topOf(pos)).colored(PonderPalette.GREEN);
 ```
-### Showing controls
+
+### Showing Controls
 Old:
 ```js
 scene.overlay().showControls(
@@ -43,13 +47,10 @@ New:
 scene.showControls(120, pos, "left").rightClick().withItem("shears");
 ```
 
-
-## For the utils
+## Utils
 
 | Old version     | New version                          |
 | --------------- | ------------------------------------ |
 | `util.grid()`   | `util.grid` or `utils.getGrid()`     |
 | `util.select()` | `util.select` or `utils.getSelect()` |
 | `util.vector()` | `util.vector` or `utils.getVector()` |
-
-

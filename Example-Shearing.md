@@ -53,5 +53,4 @@ onEvent("ponder.registry", (event) => {
             scene.idle(60);
         });
 });
-
 ```
