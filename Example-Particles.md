@@ -177,3 +177,11 @@ onEvent("ponder.registry", (event) => {
         });
 });
 ```
+## Showcase for the simple/dust/item/block particles
+![](previews/particles_main.gif)
+
+## Showcase for the custom position & motion transformations
+![](previews/particles_transform.gif)
+
+## Showcase for the fluids
+![](previews/particles_fluid.gif)

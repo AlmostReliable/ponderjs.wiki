@@ -54,3 +54,5 @@ onEvent("ponder.registry", (event) => {
         });
 });
 ```
+
+![](previews/sheep_example.gif)
