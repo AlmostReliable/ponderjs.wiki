@@ -1,0 +1,3 @@
+AE2 needs special treatment if you want to use it in Ponder scenes. Due to the mod's architecture and their mainly server-sided implementation, the AE2 devs added some utilities to their mod in order for Ponder to correctly render objects of the mod.
+
+A good guide with examples and explanations can be found [on their repository](https://github.com/AppliedEnergistics/Applied-Energistics-2/blob/master/ponderjs.md).
