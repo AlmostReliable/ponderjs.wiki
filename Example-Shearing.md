@@ -1,5 +1,6 @@
 ```js
-onEvent("ponder.tag", (event) => {
+// for 1.18 pls use: onEvent("ponder.tag")
+Ponder.tags((event) => {
     event.createTag("lytho:ponder_test", "minecraft:shears", "Test name", "Some test description!", [
         "minecraft:shears",
     ]);
@@ -8,7 +9,8 @@ onEvent("ponder.tag", (event) => {
     event.remove("kinetic_appliances", ["create:deployer", "create:encased_fan"]);
 });
 
-onEvent("ponder.registry", (event) => {
+// for 1.18 pls use: onEvent("ponder.registry")
+Ponder.registry((event) => {
     event
         .create("minecraft:shears")
         .tag("lytho:ponder_test")

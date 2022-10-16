@@ -1,5 +1,6 @@
 ```js
-onEvent("ponder.tag", (event) => {
+// for 1.18 pls use: onEvent("ponder.tag")
+Ponder.tags((event) => {
     event.createTag("particle_test", "minecraft:blaze_powder", "Test name", "Some test description!", [
         "minecraft:blaze_powder",
     ]);
@@ -8,7 +9,8 @@ onEvent("ponder.tag", (event) => {
 const TICK_LENGTH = 20;
 const IDLE_TICK_LENGTH = TICK_LENGTH * 3;
 
-onEvent("ponder.registry", (event) => {
+// for 1.18 pls use: onEvent("ponder.registry")
+Ponder.registry((event) => {
     /**
      * Prints all particle names in the client.txt which can be used for scene.particles.simple().
      */
